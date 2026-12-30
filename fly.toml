@@ -1,0 +1,21 @@
+# Fly.io deployment config (gives you https://meshx-keys.fly.dev, no domain needed!)
+app = "meshx-keys"
+primary_region = "bom" # Mumbai
+
+[build]
+  dockerfile = "Dockerfile"
+
+[env]
+  NODE_ENV = "production"
+  PORT = "4500"
+  MESHX_DB_PATH = "/data/meshx-keys.sqlite"
+
+[http_service]
+  internal_port = 4500
+  force_https = true
+  auto_stop_machines = "stop"
+  auto_start_machines = true
+
+[[mounts]]
+  source = "meshx_data"
+  destination = "/data"

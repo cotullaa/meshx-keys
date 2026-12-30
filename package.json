@@ -1,0 +1,16 @@
+{
+  "name": "meshx-keys",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "description": "MeshX Keys — API Key Management, Rate Limiting, Usage Analytics & Prepaid ₹99 Credit Gateway",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node tests/e2e.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}

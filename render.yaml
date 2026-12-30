@@ -1,0 +1,22 @@
+# One-click Render deployment (gives you a free HTTPS *.onrender.com URL, no domain needed!)
+services:
+  - type: web
+    name: meshx-keys
+    runtime: docker
+    plan: starter
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 4500
+      - key: MESHX_DB_PATH
+        value: /data/meshx-keys.sqlite
+      - key: MESHX_ADMIN_PASSWORD
+        generateValue: true
+      - key: MESHX_MASTER_KEY
+        generateValue: true
+    disk:
+      name: meshx-data
+      mountPath: /data
+      sizeGB: 1

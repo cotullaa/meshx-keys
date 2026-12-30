@@ -1,0 +1,19 @@
+# Secrets & local environment
+.env
+.env.local
+.env.*.local
+
+# Persistent SQLite database & local runtime data
+data/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+
+# Local binaries (cloudflared, etc.)
+bin/
+
+# Dependencies & OS noise
+node_modules/
+.DS_Store
+Thumbs.db
+*.log

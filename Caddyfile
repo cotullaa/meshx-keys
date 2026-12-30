@@ -1,0 +1,7 @@
+# Automatic HTTPS reverse proxy for MeshX Keys
+# Replace keys.yourdomain.com with your real domain.
+
+keys.yourdomain.com {
+    reverse_proxy meshx-keys:4500
+    encode gzip
+}
